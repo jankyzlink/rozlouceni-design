@@ -1,9 +1,9 @@
 {
   "name": "@rozlouceni/tokens",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Design tokeny značky Rozloučení (paleta Eternal Blue) pro Tailwind CSS v4",
   "license": "UNLICENSED",
-  "files": ["index.css", "tokens.css", "theme.css"],
+  "files": ["index.css", "tokens.css", "theme.css", "assets"],
   "style": "index.css",
   "exports": {
     ".": "./index.css",

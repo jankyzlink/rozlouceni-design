@@ -5,12 +5,13 @@
  * Písma: soubory písem balíček neobsahuje. Zóna je načte sama a buď je
  * pojmenuje "Inter" / "Gelica" (@font-face, Google Fonts), nebo nastaví
  * proměnné --font-inter / --font-gelica (next/font). Bez Gelicy se nadpisy
- * vykreslí Georgií.
+ * vykreslí Georgií. Zóna s písmem PP Fragment nastaví --font-fragment, které
+ * má před Gelicou přednost.
  */
 
 @theme inline {
   --font-body: var(--font-inter, "Inter"), -apple-system, "Segoe UI", sans-serif;
-  --font-display: var(--font-gelica, "Gelica"), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-fragment, var(--font-gelica, "Gelica")), Georgia, "Times New Roman", serif;
 
   --color-surface: var(--color-surface);
   --color-surface-raised: var(--color-surface-raised);
@@ -52,4 +53,11 @@
 
   --shadow-card: var(--shadow-card);
   --shadow-card-hover: var(--shadow-card-hover);
+
+  --color-surface-sky: var(--color-surface-sky);
+  --color-surface-card: var(--color-surface-card);
+  --color-surface-bar: var(--color-surface-bar);
+  --color-divider: var(--color-divider);
+  --color-nav-active: var(--color-nav-active);
+  --shadow-panel: var(--shadow-panel);
 }
