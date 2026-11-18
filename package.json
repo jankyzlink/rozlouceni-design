@@ -9,7 +9,8 @@
     ".": "./index.css",
     "./index.css": "./index.css",
     "./tokens.css": "./tokens.css",
-    "./theme.css": "./theme.css"
+    "./theme.css": "./theme.css",
+    "./assets/*": "./assets/*"
   },
   "scripts": {
     "check": "node scripts/check-contrast.mjs"
