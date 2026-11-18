@@ -62,11 +62,17 @@
   /* Horní okraj přechodu v záhlaví; přechod končí v --color-surface. */
   --color-surface-sky: #BAD7F0;
   /* Poloprůhledná karta a lišta ležící na přechodu. */
-  --color-surface-card: rgba(255, 255, 255, 0.60);
+  --color-surface-card: rgba(255, 255, 255, 0.65);
   --color-surface-bar: rgba(255, 255, 255, 0.65);
   /* Linka pod záhlavím; mezi sekcemi se používá s 50% průhledností. */
   --color-divider: #AABED8;
+  /* Linky uvnitř karet a obrysy malých tlačítek. */
+  --color-border-edge: #D1D2E0;
+  /* Titulek zvýrazněné karty (zpráva, která čeká na pozornost). */
+  --color-surface-highlight: #FFF3B3;
   /* Aktivní položka navigace. */
   --color-nav-active: #EECBF1;
   --shadow-panel: 0 1px 4px rgba(0, 0, 0, 0.15), 0 1px 2px rgba(0, 0, 0, 0.02);
+  /* List papíru (parte) ležící na ploše. */
+  --shadow-sheet: 0 4px 20px rgba(0, 0, 0, 0.15);
 }

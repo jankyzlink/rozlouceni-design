@@ -57,7 +57,54 @@
   --color-surface-sky: var(--color-surface-sky);
   --color-surface-card: var(--color-surface-card);
   --color-surface-bar: var(--color-surface-bar);
+  --color-surface-highlight: var(--color-surface-highlight);
   --color-divider: var(--color-divider);
+  --color-border-edge: var(--color-border-edge);
   --color-nav-active: var(--color-nav-active);
   --shadow-panel: var(--shadow-panel);
+  --shadow-sheet: var(--shadow-sheet);
+
+  /* Textové styly z Figmy (stránka Typography). Utility nastaví velikost
+     a výšku řádku; řez se volí zvlášť: font-normal (Regular), font-medium
+     (Semibold), font-semibold (Bold). Patková varianta se kombinuje
+     s font-display.
+
+     Figma definuje tyto kombinace velikost × řez:
+       Serif (font-display):
+         Display Small · Heading Large · Heading Medium · Heading Small · Body Large
+       Regular (font-normal):
+         Body Large · Body Medium · Body Small · Caption Large · Caption Medium
+       Semibold (font-medium, 500):
+         Heading Small · Body Large · Body Medium · Body Small · Caption Large · Caption Medium · Caption Small
+       Bold (font-semibold, 600):
+         Body Large · Body Medium · Body Small · Caption Large */
+  --text-serif-display-sm: 3.75rem;
+  --text-serif-display-sm--line-height: 5rem;
+  --text-serif-heading-lg: 3rem;
+  --text-serif-heading-lg--line-height: 4rem;
+  --text-serif-heading-md: 2.25rem;
+  --text-serif-heading-md--line-height: 3rem;
+  --text-serif-heading-sm: 1.6875rem;
+  --text-serif-heading-sm--line-height: 2.625rem;
+  --text-serif-body-lg: 1.5rem;
+  --text-serif-body-lg--line-height: 2rem;
+
+  --text-heading-sm: 1.6875rem;
+  --text-heading-sm--line-height: 2.625rem;
+  --text-body-lg: 1.3125rem;
+  --text-body-lg--line-height: 2.125rem;
+  --text-body-md: 1.125rem;
+  --text-body-md--line-height: 1.75rem;
+  --text-body-sm: 1rem;
+  --text-body-sm--line-height: 1.5rem;
+  --text-caption-lg: 0.875rem;
+  --text-caption-lg--line-height: 1.25rem;
+  --text-caption-md: 0.75rem;
+  --text-caption-md--line-height: 1.125rem;
+  --text-caption-sm: 0.6875rem;
+  --text-caption-sm--line-height: 1.125rem;
+
+  /* Mimo škálu: zkratka měsíce v dlaždici data. */
+  --text-nano: 0.625rem;
+  --text-nano--line-height: 0.75rem;
 }
