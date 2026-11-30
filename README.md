@@ -39,12 +39,12 @@ V hlavním CSS souboru zóny, hned za importem Tailwindu:
 
 ### Písma
 
-Soubory písem balíček neobsahuje (Gelica je licencovaná). Zóna je načte sama:
+Nadpisové písmo je **Gelica** (řezy Regular 400, Light 300, Italic). Soubory WOFF2 jsou v `assets/fonts/`. Běžný text zůstává Inter.
 
-- **Next.js**: `next/font` s proměnnou `--font-inter` (a později `--font-gelica`) na `<html>`.
-- **Vite / čisté CSS**: rodiny pojmenované `Inter` a `Gelica` (`@font-face` nebo Google Fonts).
+- **Vite zóny**: `@import "@rozlouceni/tokens/fonts.css";` — načte `@font-face` pro Gelicu.
+- **Next.js zóny**: `next/font/local` s WOFF2 soubory z balíčku, proměnná `--font-gelica` na `<html>`, `display: "swap"`.
 
-Bez Gelicy se nadpisy vykreslí Georgií.
+Bez vlastního písma se nadpisy vykreslí Georgií (fallback).
 
 ### Vlastní hodnoty zóny
 
