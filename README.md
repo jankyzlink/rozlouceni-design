@@ -39,12 +39,12 @@ V hlavním CSS souboru zóny, hned za importem Tailwindu:
 
 ### Písma
 
-Nadpisové písmo je **PP Fragment Glare Regular** (jediný řez, váha 400). Soubor WOFF2 je v `assets/fonts/`. Běžný text zůstává Inter.
+Soubory písem balíček neobsahuje (Gelica je licencovaná). Zóna je načte sama:
 
-- **Vite zóny**: `@import "@rozlouceni/tokens/fonts.css";` — načte `@font-face` pro PP Fragment.
-- **Next.js zóny**: `next/font/local` s WOFF2 souborem z balíčku, proměnná `--font-fragment` na `<html>`, `display: "swap"`.
+- **Next.js**: `next/font` s proměnnou `--font-inter` (a později `--font-gelica`) na `<html>`.
+- **Vite / čisté CSS**: rodiny pojmenované `Inter` a `Gelica` (`@font-face` nebo Google Fonts).
 
-Bez vlastního písma se nadpisy vykreslí Georgií (fallback).
+Bez Gelicy se nadpisy vykreslí Georgií.
 
 ### Vlastní hodnoty zóny
 

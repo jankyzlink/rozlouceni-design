@@ -2,15 +2,16 @@
  * Napojení tokenů na Tailwind CSS v4: vzniknou utility jako bg-surface,
  * text-on-surface-muted, border-border-strong, shadow-card, font-display.
  *
- * Písma: nadpisové písmo je PP Fragment Glare Regular (jediný řez, 400).
- * Soubor WOFF2 je v assets/fonts/. Vite zóny importují fonts.css,
- * Next.js zóny načítají písmo přes next/font/local s proměnnou
- * --font-fragment na <html>. Běžný text zůstává Inter.
+ * Písma: soubory písem balíček neobsahuje. Zóna je načte sama a buď je
+ * pojmenuje "Inter" / "Gelica" (@font-face, Google Fonts), nebo nastaví
+ * proměnné --font-inter / --font-gelica (next/font). Bez Gelicy se nadpisy
+ * vykreslí Georgií. Zóna s písmem PP Fragment nastaví --font-fragment, které
+ * má před Gelicou přednost.
  */
 
 @theme inline {
   --font-body: var(--font-inter, "Inter"), -apple-system, "Segoe UI", sans-serif;
-  --font-display: var(--font-fragment, "PP Fragment"), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-fragment, var(--font-gelica, "Gelica")), Georgia, "Times New Roman", serif;
 
   --color-surface: var(--color-surface);
   --color-surface-raised: var(--color-surface-raised);
