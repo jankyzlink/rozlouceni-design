@@ -8,7 +8,7 @@ Design tokeny značky Rozloučení (paleta Eternal Blue). Jediný zdroj pravdy p
 | moje.rozlouceni.cz | `rozlouceni-moje` |
 | app.rozlouceni.cz | `rozlouceni-app` |
 
-Vyžaduje Tailwind CSS v4. Balíček nemá build ani závislosti, jsou to tři CSS soubory.
+Vyžaduje Tailwind CSS v4. Balíček nemá build ani závislosti, jsou to CSS soubory.
 
 ## Co je uvnitř
 
@@ -16,7 +16,9 @@ Vyžaduje Tailwind CSS v4. Balíček nemá build ani závislosti, jsou to tři C
 |---|---|
 | `tokens.css` | hodnoty jako CSS proměnné na `:root` |
 | `theme.css` | napojení na Tailwind (`@theme inline`), vzniknou utility `bg-surface`, `text-on-surface-muted`, `shadow-card`, `font-display` … |
-| `index.css` | importuje oba |
+| `fonts.css` | `@font-face` pro Gelicu (Vite zóny) |
+| `components.css` | sdílené komponentové třídy (`btn-primary`, `btn-secondary`, `card`, `input-field`, `field-label`, `field-note`, `badge`, `section-label`) |
+| `index.css` | importuje `tokens.css` a `theme.css` |
 
 ## Instalace
 
@@ -45,6 +47,18 @@ Nadpisové písmo je **Gelica** (řezy Regular 400, Light 300, Italic). Soubory 
 - **Next.js zóny**: `next/font/local` s WOFF2 soubory z balíčku, proměnná `--font-gelica` na `<html>`, `display: "swap"`.
 
 Bez vlastního písma se nadpisy vykreslí Georgií (fallback).
+
+### Komponentové třídy
+
+Soubor `components.css` obsahuje sdílené třídy pro tlačítka, karty, pole a štítky. Import je volitelný — stávající weby ho nemusí přidávat.
+
+```css
+@import "tailwindcss";
+@import "@rozlouceni/tokens";
+@import "@rozlouceni/tokens/components.css";
+```
+
+Soubor neimportuje tokeny sám — zóna je musí importovat před ním. Třídy používají utility z `theme.css` (`bg-button-primary`, `text-on-surface` apod.).
 
 ### Vlastní hodnoty zóny
 
