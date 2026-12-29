@@ -48,6 +48,18 @@ Nadpisové písmo je **Gelica** (řezy Regular 400, Light 300, Italic). Soubory 
 
 Bez vlastního písma se nadpisy vykreslí Georgií (fallback).
 
+### Loga
+
+Soubory SVG jsou v `assets/logo/`. Všechna mají výšku 68 a stejnou ochrannou zónu, takže se dají zaměnit bez úpravy rozměrů.
+
+| Soubor | Značka |
+|---|---|
+| `logo-rozlouceni-horizontalni-zakladni.svg` | Rozloučení (CZ), 304 × 68 |
+| `logo-rozlucenie-horizontalni-zakladni.svg` | Rozlúčenie (SK), 296 × 68 |
+| `logo-mojerozlouceni-horizontalni-zakladni.svg` | Moje rozloučení, 440 × 68 |
+
+Import ze zóny: `@rozlouceni/tokens/assets/logo/logo-rozlucenie-horizontalni-zakladni.svg`.
+
 ### Komponentové třídy
 
 Soubor `components.css` obsahuje sdílené třídy pro tlačítka, karty, pole a štítky. Import je volitelný — stávající weby ho nemusí přidávat.
